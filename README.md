@@ -3,3 +3,9 @@ Site statique Minecraft Java en français. Décompressez le ZIP, puis importez i
 
 ## Échanges
 Vue latérale Échanges : catalogue indicatif Java 1.21 sans rééquilibrage expérimental, prix de base et livres enchantés. Les versions récentes peuvent différer.
+
+
+## 🔗 Mes projets
+
+- [minecraft][(https://tonpseudo.github.io/projet1/](https://github.com/beelze31game/minecraft))
+- [CraftVillage-FR-EN]([https://tonpseudo.github.io/projet2](https://beelze31game.github.io/CraftVillage-FR-EN/#echanges)/)
