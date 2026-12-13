@@ -10,3 +10,4 @@ Vue latérale Échanges : catalogue indicatif Java 1.21 sans rééquilibrage exp
 - [minecraft](https://github.com/beelze31game/minecraft)
 - [minecraft-village-FR-EN](https://beelze31game.github.io/minecraft-village-FR-EN)
 - [minecraft-biome](https://beelze31game.github.io/minecraft-biome/)
+- [minecraft-gear](https://beelze31game.github.io/minecraft-gear/)
